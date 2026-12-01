@@ -37,6 +37,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adiatgithub/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/adiatgithub/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
+| [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
@@ -168,6 +169,7 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/adiatgithub/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 ## Floyd's Cycle Finding Algorithm
@@ -219,4 +221,8 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
