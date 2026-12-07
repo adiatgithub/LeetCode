@@ -31,6 +31,7 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/adiatgithub/LeetCode/tree/master/0049-group-anagrams) |
+| [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/adiatgithub/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/adiatgithub/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -183,6 +184,7 @@ When approaching a new problem, I follow this 5-step checklist:
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adiatgithub/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Graph Theory
@@ -208,6 +210,7 @@ When approaching a new problem, I follow this 5-step checklist:
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
@@ -216,6 +219,7 @@ When approaching a new problem, I follow this 5-step checklist:
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
 ## Bit Manipulation
 |  |
@@ -229,4 +233,8 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
