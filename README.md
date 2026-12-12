@@ -39,6 +39,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0560-subarray-sum-equals-k](https://github.com/adiatgithub/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
 | [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
+| [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
@@ -246,6 +247,7 @@ When approaching a new problem, I follow this 5-step checklist:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 ## Monotonic Stack
 |  |
