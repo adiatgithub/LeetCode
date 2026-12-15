@@ -48,6 +48,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1470-shuffle-the-array](https://github.com/adiatgithub/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/adiatgithub/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adiatgithub/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -108,6 +109,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0303-range-sum-query-immutable](https://github.com/adiatgithub/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/adiatgithub/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adiatgithub/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Counting
@@ -234,6 +236,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Simulation
 |  |
 | ------- |
