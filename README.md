@@ -41,6 +41,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0739-daily-temperatures](https://github.com/adiatgithub/LeetCode/tree/master/0739-daily-temperatures) |
 | [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
+| [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -97,6 +98,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0049-group-anagrams](https://github.com/adiatgithub/LeetCode/tree/master/0049-group-anagrams) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adiatgithub/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
@@ -136,6 +138,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0234-palindrome-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0567-permutation-in-string](https://github.com/adiatgithub/LeetCode/tree/master/0567-permutation-in-string) |
 | [0696-count-binary-substrings](https://github.com/adiatgithub/LeetCode/tree/master/0696-count-binary-substrings) |
+| [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [0876-middle-of-the-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -176,6 +179,7 @@ When approaching a new problem, I follow this 5-step checklist:
 ## Greedy
 |  |
 | ------- |
+| [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adiatgithub/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
