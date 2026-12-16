@@ -212,12 +212,14 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adiatgithub/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Database
 |  |
@@ -252,6 +254,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -270,6 +273,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 ## Data Stream
 |  |
 | ------- |
@@ -278,4 +282,12 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
