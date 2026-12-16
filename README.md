@@ -42,6 +42,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
+| [0986-interval-list-intersections](https://github.com/adiatgithub/LeetCode/tree/master/0986-interval-list-intersections) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -141,6 +142,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0696-count-binary-substrings](https://github.com/adiatgithub/LeetCode/tree/master/0696-count-binary-substrings) |
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [0876-middle-of-the-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [0986-interval-list-intersections](https://github.com/adiatgithub/LeetCode/tree/master/0986-interval-list-intersections) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
@@ -290,4 +292,8 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/adiatgithub/LeetCode/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
