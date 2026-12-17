@@ -44,6 +44,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [0986-interval-list-intersections](https://github.com/adiatgithub/LeetCode/tree/master/0986-interval-list-intersections) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
+| [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -72,6 +73,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0756-pyramid-transition-matrix](https://github.com/adiatgithub/LeetCode/tree/master/0756-pyramid-transition-matrix) |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
+| [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
@@ -236,10 +238,12 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adiatgithub/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Binary Tree
 |  |
 | ------- |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adiatgithub/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Matrix
 |  |
 | ------- |
@@ -257,6 +261,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
 | [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Bit Manipulation
 |  |
 | ------- |
