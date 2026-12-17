@@ -96,6 +96,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1844-replace-all-digits-with-characters](https://github.com/adiatgithub/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Sorting
 |  |
@@ -118,6 +119,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adiatgithub/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Counting
 |  |
 | ------- |
@@ -187,6 +189,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adiatgithub/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adiatgithub/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
@@ -271,6 +274,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
+| [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Monotonic Stack
 |  |
 | ------- |
