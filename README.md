@@ -50,6 +50,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1470-shuffle-the-array](https://github.com/adiatgithub/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/adiatgithub/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
@@ -94,6 +95,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1417-reformat-the-string](https://github.com/adiatgithub/LeetCode/tree/master/1417-reformat-the-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adiatgithub/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/adiatgithub/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
@@ -147,6 +149,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [0876-middle-of-the-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0986-interval-list-intersections](https://github.com/adiatgithub/LeetCode/tree/master/0986-interval-list-intersections) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adiatgithub/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
