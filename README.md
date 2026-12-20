@@ -56,6 +56,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [2678-number-of-senior-citizens](https://github.com/adiatgithub/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adiatgithub/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adiatgithub/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -100,6 +101,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [2678-number-of-senior-citizens](https://github.com/adiatgithub/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Sorting
