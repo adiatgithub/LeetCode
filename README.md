@@ -56,6 +56,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adiatgithub/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adiatgithub/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -111,6 +112,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Prefix Sum
@@ -258,10 +260,12 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
+| [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -299,6 +303,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
+| [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 ## Graph Coloring
 |  |
 | ------- |
