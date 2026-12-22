@@ -83,6 +83,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adiatgithub/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -102,6 +103,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2678-number-of-senior-citizens](https://github.com/adiatgithub/LeetCode/tree/master/2678-number-of-senior-citizens) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Sorting
@@ -116,6 +118,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Prefix Sum
 |  |
@@ -133,6 +136,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -198,6 +202,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adiatgithub/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adiatgithub/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
