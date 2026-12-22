@@ -65,6 +65,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [3364-minimum-positive-sum-subarray](https://github.com/adiatgithub/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/adiatgithub/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Hash Table
 |  |
@@ -206,6 +207,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adiatgithub/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/adiatgithub/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Math
 |  |
@@ -291,6 +293,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0764-largest-plus-sign](https://github.com/adiatgithub/LeetCode/tree/master/0764-largest-plus-sign) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/adiatgithub/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Monotonic Stack
 |  |
 | ------- |
