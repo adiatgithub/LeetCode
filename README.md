@@ -55,6 +55,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
+| [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adiatgithub/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
@@ -84,6 +85,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
+| [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adiatgithub/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -141,6 +143,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
+| [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
@@ -222,6 +225,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adiatgithub/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
+| [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/adiatgithub/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/adiatgithub/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adiatgithub/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
