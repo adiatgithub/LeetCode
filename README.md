@@ -223,6 +223,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0367-valid-perfect-square](https://github.com/adiatgithub/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adiatgithub/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/adiatgithub/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 | [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
@@ -246,6 +247,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/adiatgithub/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adiatgithub/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/adiatgithub/LeetCode/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
@@ -292,11 +294,13 @@ When approaching a new problem, I follow this 5-step checklist:
 | [0200-number-of-islands](https://github.com/adiatgithub/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adiatgithub/LeetCode/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/adiatgithub/LeetCode/tree/master/0565-array-nesting) |
+| [0672-bulb-switcher-ii](https://github.com/adiatgithub/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/adiatgithub/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/adiatgithub/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0756-pyramid-transition-matrix](https://github.com/adiatgithub/LeetCode/tree/master/0756-pyramid-transition-matrix) |
 ## Dynamic Programming
 |  |
