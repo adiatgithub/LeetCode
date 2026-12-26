@@ -68,6 +68,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [3364-minimum-positive-sum-subarray](https://github.com/adiatgithub/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/adiatgithub/LeetCode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/adiatgithub/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/adiatgithub/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Hash Table
@@ -90,6 +91,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adiatgithub/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/adiatgithub/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -127,6 +129,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adiatgithub/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adiatgithub/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/adiatgithub/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -291,6 +294,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
+| [3842-toggle-light-bulbs](https://github.com/adiatgithub/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
