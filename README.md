@@ -114,6 +114,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/adiatgithub/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adiatgithub/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/adiatgithub/LeetCode/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3894-traffic-signal-color](https://github.com/adiatgithub/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/adiatgithub/LeetCode/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Sorting
 |  |
@@ -236,6 +237,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/adiatgithub/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/adiatgithub/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adiatgithub/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/adiatgithub/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -295,6 +297,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [2679-sum-in-a-matrix](https://github.com/adiatgithub/LeetCode/tree/master/2679-sum-in-a-matrix) |
 | [3842-toggle-light-bulbs](https://github.com/adiatgithub/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adiatgithub/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
