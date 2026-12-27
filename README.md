@@ -48,6 +48,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1260-shift-2d-grid](https://github.com/adiatgithub/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1386-cinema-seat-allocation](https://github.com/adiatgithub/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/adiatgithub/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/adiatgithub/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -84,6 +85,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1002-find-common-characters](https://github.com/adiatgithub/LeetCode/tree/master/1002-find-common-characters) |
 | [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
+| [1386-cinema-seat-allocation](https://github.com/adiatgithub/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
 | [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
@@ -215,6 +217,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0870-advantage-shuffle](https://github.com/adiatgithub/LeetCode/tree/master/0870-advantage-shuffle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
+| [1386-cinema-seat-allocation](https://github.com/adiatgithub/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adiatgithub/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/adiatgithub/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -312,6 +315,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/adiatgithub/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0756-pyramid-transition-matrix](https://github.com/adiatgithub/LeetCode/tree/master/0756-pyramid-transition-matrix) |
+| [1386-cinema-seat-allocation](https://github.com/adiatgithub/LeetCode/tree/master/1386-cinema-seat-allocation) |
 ## Dynamic Programming
 |  |
 | ------- |
