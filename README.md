@@ -54,6 +54,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1470-shuffle-the-array](https://github.com/adiatgithub/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/adiatgithub/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
@@ -87,6 +88,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1110-delete-nodes-and-return-forest](https://github.com/adiatgithub/LeetCode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/adiatgithub/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1386-cinema-seat-allocation](https://github.com/adiatgithub/LeetCode/tree/master/1386-cinema-seat-allocation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
 | [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
@@ -112,6 +114,7 @@ When approaching a new problem, I follow this 5-step checklist:
 | [1844-replace-all-digits-with-characters](https://github.com/adiatgithub/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adiatgithub/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/adiatgithub/LeetCode/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2456-most-popular-video-creator](https://github.com/adiatgithub/LeetCode/tree/master/2456-most-popular-video-creator) |
 | [2678-number-of-senior-citizens](https://github.com/adiatgithub/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/adiatgithub/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -149,6 +152,7 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0811-subdomain-visit-count](https://github.com/adiatgithub/LeetCode/tree/master/0811-subdomain-visit-count) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adiatgithub/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adiatgithub/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2347-best-poker-hand](https://github.com/adiatgithub/LeetCode/tree/master/2347-best-poker-hand) |
 | [2364-count-number-of-bad-pairs](https://github.com/adiatgithub/LeetCode/tree/master/2364-count-number-of-bad-pairs) |
