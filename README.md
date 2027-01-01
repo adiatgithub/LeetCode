@@ -161,6 +161,7 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/adiatgithub/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/adiatgithub/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/adiatgithub/LeetCode/tree/master/0367-valid-perfect-square) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/adiatgithub/LeetCode/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 ## Sliding Window
@@ -373,4 +374,8 @@ When approaching a new problem, I follow this 5-step checklist:
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/adiatgithub/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adiatgithub/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
